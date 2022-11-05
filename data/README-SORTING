@@ -1,0 +1,7 @@
+the correct sorting command is
+
+sort -t$'	' -k1b,1 -k3n,3
+
+this goes alphabetical in the first column,
+it puts for example pombo and then pombo ijo etc., so the plain word comes.first
+and then it sorts by the number field, so words with multiple meanings are in order 1 2 3 etc.
