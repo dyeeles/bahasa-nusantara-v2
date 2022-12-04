@@ -1,0 +1,172 @@
+\documentclass[9pt,a6paper,twoside]{memoir}
+
+\usepackage{davedict}
+
+\begin{document}
+
+%-----------------------------------------------------
+%---------------- FRONT MATTER ---------------- 
+%-----------------------------------------------------
+
+\frontmatter
+
+\pagestyle{front}
+\setstretch{1.0}
+
+%---------------- TITLE PAGE ---------------- 
+\includepdf{./title-page.pdf}
+%\cleardoublepage
+
+
+%---------------- PREFACE ---------------- 
+%\clearpage	
+%\thispagestyle{empty}
+%\vspace*{\fill}
+%\begin{center}
+%\begin{minipage}{\textwidth}
+%
+%\begin{center}{\large\textlcsc{\widehead{A note on the type}}} \end{center}
+%
+%\shapepar{\squareshape}{
+%\small \itshape This dictionary has been set in Williams Caslon, a digital reproduction of the influential and singularly sturdy type crafted by William Caslon that prevailed in England in the latter half of the 17\textsuperscript{th} century before seeing a resurgence in popularity in the late 18\textsuperscript{th} and early 20\textsuperscript{th} centuries. Created by William Berkson in 2010, it is a fascinating study in the processes and pitfalls---and ultimately, futility---in striving to achieve authenticity in such historical revivals.  Typesetting, composition, and typographical elements are by the author using the XeTeX engine with the fontspec package.
+%}
+%
+%\end{minipage}
+%\end{center}
+%\vspace*{\fill}
+%\clearpage
+
+\thispagestyle{empty}
+\phantom{i}
+\vfill
+{\small
+Copyright © 2023 Dave Yeeles\\
+
+All rights reserved.\\
+
+\textlcsc{ISBN} 978-1-4466-9999-1\\
+
+Printed by Lulu Press, Inc. in the United Kingdom.\\
+
+First printing, 2023\\
+
+Lulu Press,
+
+London,
+
+KT9 1EX
+}
+
+\clearpage
+
+\setstretch{1.2}
+\chapter*{\textlcsc{\widehead{Preface}}}
+\input{./preface.tex}
+
+\clearpage
+
+% Blank page on reverse of preface
+\thispagestyle{empty}
+\null
+%\clearpage
+
+
+%---------------------------------------------------
+%---------------- MAIN MATTER ---------------- 
+%---------------------------------------------------
+
+\mainmatter
+
+\pagestyle{main}
+\setstretch{1.0}
+\setlength{\parskip}{0.5\baselineskip}
+\setlength{\parindent}{0pt}
+
+\chapter*{\textlcsc{\widehead{\huge a}}}
+\input{./dicts/dict-a.tex}
+
+\section*{\textlcsc{\widehead{\huge b}}}
+\input{./dicts/dict-b.tex}
+
+\section*{\textlcsc{\widehead{\huge c}}}
+\input{./dicts/dict-c.tex}
+
+\section*{\textlcsc{\widehead{\huge d}}}
+\input{./dicts/dict-d.tex}
+
+\section*{\textlcsc{\widehead{\huge e}}}
+\input{./dicts/dict-e.tex}
+
+\section*{\textlcsc{\widehead{\huge f}}}
+\input{./dicts/dict-f.tex}
+
+\section*{\textlcsc{\widehead{\huge g}}}
+\input{./dicts/dict-g.tex}
+
+\section*{\textlcsc{\widehead{\huge h}}}
+\input{./dicts/dict-h.tex}
+
+\section*{\textlcsc{\widehead{\huge i}}}
+\input{./dicts/dict-i.tex}
+
+\section*{\textlcsc{\widehead{\huge j}}}
+\input{./dicts/dict-j.tex}
+
+\section*{\textlcsc{\widehead{\huge k}}}
+\input{./dicts/dict-k.tex}
+
+\section*{\textlcsc{\widehead{\huge l}}}
+\input{./dicts/dict-l.tex}
+
+\section*{\textlcsc{\widehead{\huge m}}}
+\input{./dicts/dict-m.tex}
+
+\section*{\textlcsc{\widehead{\huge n}}}
+\input{./dicts/dict-n.tex}
+
+\section*{\textlcsc{\widehead{\huge o}}}
+\input{./dicts/dict-o.tex}
+
+\section*{\textlcsc{\widehead{\huge p}}}
+\input{./dicts/dict-p.tex}
+
+%\section*{\textlcsc{\widehead{\huge q}}}
+%\input{./dicts/dict-q.tex}
+
+\section*{\textlcsc{\widehead{\huge r}}}
+\input{./dicts/dict-r.tex}
+
+\section*{\textlcsc{\widehead{\huge s}}}
+\input{./dicts/dict-s.tex}
+
+\section*{\textlcsc{\widehead{\huge t}}}
+\input{./dicts/dict-t.tex}
+
+\section*{\textlcsc{\widehead{\huge u}}}
+\input{./dicts/dict-u.tex}
+
+%\section*{\textlcsc{\widehead{\huge v}}}
+%\input{./dicts/dict-v.tex}
+
+\section*{\textlcsc{\widehead{\huge w}}}
+\input{./dicts/dict-w.tex}
+
+\section*{\textlcsc{\widehead{\huge y\,--\,z}}}
+%\input{./dicts/dict-x.tex}
+%\input{./dicts/dict-y.tex}
+%\input{./dicts/dict-z.tex}
+\input{./dicts/dict-yz.tex}
+
+\chapter*{\textlcsc{\widehead{fish}}}
+\input{./dicts/dict-fish.tex}
+
+\chapter*{\textlcsc{\widehead{animals}}}
+\input{./dicts/dict-animal.tex}
+
+\chapter*{\textlcsc{\widehead{plants}}}
+\input{./dicts/dict-plant.tex}
+
+\chapter*{\textlcsc{\widehead{expressions}}}
+\input{./dicts/dict-expression.tex}
+
+\end{document}
