@@ -1,0 +1,188 @@
+
+%---------- INTRO ----------
+
+As I sit here to write this preface it is a Wednesday night in May 2022. I'm hunched on the floor of my really quite \DY{crappy} bedsit here in Taipei (though can it be called a bedsit if the only cooking facilities are a camping stove?) typing this out on a little fold-out keyboard on my phone. This dictionary you're reading doesn't yet exist, or at least not in the polished, fancy-looking form you hopefully have it now: I've got about four separate word lists from various sources, one of them is only half-translated, a couple are complete but I need to go through and figure out what to do abut duplicates, and everyone seems to use different orthographies. An x for a glottal stop? Come on. And I've just come across another historical vocabulary that is looking like I'll have to fold in to all this at some point.
+
+\DY{It's a far cry from} when I started this project last year. I was in Ambon \DY{[...] }
+
+But here I am, writing this preface to procrastinate the real work of compiling this dictionary, which in itself is one big procrastination fom my actual job. \DY{[...]}
+
+\DY{For anyone interested, I've been exclusively using my phone and the Termux terminal emulator for Android for everything in this project, with vim for text editing. The true dictionary is not so much this document you're reading, but a tab-separated text file containing, for each word, its corresponding translation, grammar, category, etymology, and source. This was constructed through heavy use of bash, sed, awk, and grep to do everything, and a little bit of Tesseract OCR. Then there's a bash script to pull out the data from that and TeX it up. The document itself has been constructed using the Xelatex typesetting engine.}
+
+\DY{I hope you find this a useful resource, or at least an interesting snapshot of the state of this language at this particular time. In another twenty years it'll have changed because it changes so quickly, so please enjoy.}\\
+
+
+
+
+%---------- ACKNOWLEDGEMETS ----------
+
+I would like to thank X, Y, and Z for updated definitions from the source material, and X, Y, and Z for reviewing these translations in light of current usage.
+
+\begin{flushright}
+\textlcsc{D. W. Y.}
+
+{\itshape 17\textsuperscript{th} May 2022}
+\end{flushright}
+
+\clearpage
+
+
+
+%---------- INTRODUCTION ----------
+
+%\subsection*{How to use this book}
+\chapter*{\textlcsc{\widehead{Introduction}}}
+
+%\clearpage
+%
+
+%---------- REFERENCES ----------
+
+This dictionary represents a collation, translation, and standardisation of five major sources: Takaria \& Pieter's {\itshape Kamus Bahasa Melayu Ambon--Indonesia} (1998), van Minde's {\itshape Malayu Ambong: Phonology, Morphology, Syntax} (1997), the `Ambon Maleis' word list reproduced in Stokhof's {\itshape Holle Lists: Vocabularies in Languages of Indonesia Vol. 3/3} (1987), Devin's online {\itshape Bahasa Ambon - English Dictionary} hosted by Universitas Pattimura at \texttt{dict.unpatti.ac.id} since 2011, and the {\itshape Bahasa Ambon Hari-Hari} series of blog posts written by Pattiasina in 2011 at \texttt{malukulease.blogspot.com}. \DY{And derived and translated from the KutiKata series of articles on portretmaluku.id written by Elifas Tomix Maspaitella in 2021, which include a lot of cultural information and context and example sentences.}
+
+\DY{Takaria \& Pieter's work is an Ambon to Indonesian dictionary which has been translated by the author to the best of his (limited) ability, and is at time of writing 24 years old blah blah these languages change so fast not standardised flexible blah changed a lot probably.}
+
+Van Minde's book---from the same year, strangely enough---is derived from his Ph.D. thesis of the same name submitted to the University of \DY{Blah}. While this is \DY{published, hard to find anywhere} \DY{blah blah blah Ph.D. thesis, only copy I could find anywhere was in the British Library in London when I went back home for a visit in the summer of 2023}.
+
+Also Holle, \DY{blah blah blah Karel Holle project, Stokhof reprint, blah blah blah}. Whoever actually wrote up this list goes entirely unrecorded and unknown, as far as I can determine.
+
+Devin's dictionary seems to be based on his extensive resesrch in the area, but while there are numerous publications around this research it seems that his dictionary of Ambon terms only exists on a stranded webpage hosted by Universitas Pattimura from, possibly, 2011, though it feels significantly older and links to a now-dead personal webpage of Devin's as a source. A simple dcript written by the author scraped the data from this page and tidied it up for use, but Devin uses a somewhat idiosyncratic orthography such as a reduplication of vowels and the use of x for the glottal stop /blah/. All this was replaced by the author with a more standard Indonesian orthography. Devin's dictionary also took a different approach to the current work in as much as it contains every word even wherethat word and its usage are identical to standard Indonesian. These cases were manually removed, but no doubt a large number have snuck through. Translations and definitions were sometimes rewritten, particularly with regards to natural history - plant and animal names were filled in by the author and modern accepted scientific binomial names were updated. This dictionary is currently hosted online by Universitas Pattimura at dict.unpatti.ac.id, though seems to be a relic webpage that's just been forgotten. On that site the data is apparently adapted from {\itshape Bahasa Ambon - English Dictionary}, by Devin, which is a broken hyperlink to what must have been the author's personal webpage, oldmaluku.com, where his dictionary was seemingly collected in a single text file labelled `ambondic.txt'. That site no longer exists, the file is apparently now lost wherever it was once hosted, and I really don't think the site now will exist much longer.
+
+Pattiasina's blog posts, while the most nonstandard of the three main soirces, arguably is the most reliable. This is a vocabulary composed by a native speaker of the language, and while personal biases and usage may creep into such a vocabulary, it seems a far more primary source than the others. This list was also in Indonesian and translated by the author, and featured lots of reduplicated consonants not found in Indonesian or in anyone else's usage of the Ambonese Creole ({\itshape kallom, kopper, morettu}) that I've removed.
+
+The final source has been the countless academic publications that exist free to access online that have been used by the author to identify various animals, fish, and plants. In most cases I have tried to find the modern accepted scientific names for each such entry in the other five dictionaries, which were quite often of the form {\itshape``a kind of fish''}, and verified against a second separate publication. Though often there would be differences and disagreements in the identification of a species, and it could well be that the later paper is simply citing the earlier rather than being an independent verification, much as I have done here. I tried to check a few different ones to avoid this.\\
+
+
+%---------- WHY CREOLE ----------
+
+There is a further academic literature issue, one which I'm sure will have come immediately to mind for a number of readers and is, perhaps, rather more fundamental to this dictionary, namely: {\itshape can this rightly be called a creole?}
+
+Given that that's what I've put on the front of the book, it should be fairly clear where I stand on the issue, so I think it is worth spending a little time explaining my reasoning. I don't doubt some will find it flawed, suspect, or otherwise erroneous, but I'll lay it out here nonetheless as it seems to me to satisfy most of the various criteria most often given as defining a creole.
+
+The issue, of course, is one that linguists have been struggling with for as long as they've been around; namely, where do you draw the line between a language, a dialect, an accent? When in the evolution of a language can you mark it as being clearly distinct from its parent language, from other neighbouring languages? The answer being of course that you can't. They all lie on a spectrum and their classifications as one thing or another are tied up inextricably with concepts of culture, nationality, identity, politics, a whole host of other nebulous, \DY{emotional} concepts.
+
+This idea of a continuous spectrum of variation to which we try to cut up inyo helpful labelled chunks is, I hope, nothing particularly controversial. That controversy comes in when you try to get everyone to agree on where the hard limits of these terms sit on that spectrum in a way that can be applied universally. Generally though, there are the following rough labels in common usage by the layperson for things that exist along that spectrum that haven't quite got as far as `a language': dialect, creole, pidgin, and patois. Let's explore why I've settled on creole for this dictionary.
+
+A dialect is generally mutually intelligble with its \DY{base} language, and often is determined by geographic separation or whatever. Importantly, it is not necessarily a merging and mixing of languages due to trade or colonialism---of course, in some cases it most certainly is, but not in the general case.
+
+Creoles, pidgins, and patois do share this sense. They are languages that develop in a relatively short span of time from the mixing and simplifying of different languages, typically as a result of trade or colonialism. But whereas a pidgin is generally learned as a seconde language, a creole is spoken as a first language among the population. Interestingly a patois is not a formally-defined linguistic term: it can refer to a pidgin or a creole, so you could call this a patois if you were so inclined. But in an effort not to perpetuate ill-defined terms I think we'll not. \DY{As it is first language, let's go with creole.}
+
+\DY{Of course these definitions not definitive and final, lots of argument in the literature, but at the time of writing these may be considered broad sort-of-acepted features that tend to apply, or are mostly accepted de-facto definitions in the literature.} But let's look a little deeper into some of these generally accepted features of a creole and see how \DY{this stacks up}.
+
+We said earlier that a creole is \DY{language, short time, mixing, colonialism}. Certainly all this seems to apply here:tThere is clear influence in the vocabulary from Indonesian, Dutch, Portuguese, English, as well as terms undoubtedly from indigenous languages. While Indonesian clearly forms the \DY{raw base}, \DY{the colonial period has all been in the past 500 years}.
+
+\DY{``The lexicon of a creole language is largely supplied by the parent languages, particularly that of the most dominant group in the social context of the creole's construction. However, there are often clear phonetic and semantic shifts.''}
+
+Lexicon clearly full of words from Dutch, Portuguese, English, local, and most of all Indonesian because surrounded by Indonesia. \DY{And those phonetic shifts:} the Indonesian /ə/ is entirely subsumed by /a/, /u/ by /o/, while the subtle {\itshape -k} and {\itshape -h} final vowel modifiers are lost entirely.
+
+\DY{``often characterized by a tendency to systematize their inherited grammar (e.g., by eliminating irregularities or regularizing the conjugation of otherwise irregular verbs)''}
+
+The Indonesian {\itshape ter-} and {\itshape te-} prefices become {\itshape ta-}. {\itshape per-} and {\itshape pe-} become {\itshape pa-}.
+
+\DY{``Like most non-official and minority languages, creoles have generally been regarded in popular opinion as degenerate variants or dialects of their parent languages. ''}
+
+\DY{Yep.}
+
+So all in all I hope it's not seen as too \DY{crazy} to call this a creole.\\
+
+
+%---------- WHY SIMPLIFIED ----------
+
+You've probably also noticed that this is titled a `simplified' dictionary. This is because it's not like a normal dictionary where it has loads of info densely packed in each entry, like whether it's an intransitive verb or whatever, pronunciation guide, example sentance usage, etymology, all of that stuff. All of that is fine and good and interesting, but it leads to a very dense and aesthetically confusing book---it reduces readability. This dictionary is intended as a quick, clear reference that just tells you what you need to know. Functionality has been the key principle in the presentation of this information. \DY{Blah blah blah.}\\
+
+
+%---------- ABOUT ----------
+
+This dictionary contains only those words that differ from standard Indonesian. While Indonesian is undoubtedly the \DY{main thing forming the skeleton here, blah blah blah.}
+
+The reader will no doubt notice that many of the words here can be derived from it by applying the following broad substitutions:
+
+\begin{itemize}
+	\item Initial {\bfseries -e}, {\bfseries -er} syllables in grammatical prefixes become {\bfseries -a}
+	\begin{itemize}[label= ]
+		\item \itshape b\underline{er}diri $\rightarrow$ b\underline{a}diri
+		\item \itshape t\underline{er}bakar $\rightarrow$ t\underline{a}bakar
+	\end{itemize}
+	\item Final {\bfseries -n}, {\bfseries -m} modifiers become {\bfseries -ng}
+	\begin{itemize}[label= ]
+		\item \itshape tema\underline{n} $\rightarrow$ tama\underline{ng}
+		\item \itshape asa\underline{m} $\rightarrow$ asa\underline{ng}
+	\end{itemize}
+	\item Final {\bfseries -k}, {\bfseries -h} modifiers are dropped
+	\begin{itemize}[label= ]
+		\item \itshape ana\underline{k} $\rightarrow$ ana\underline{\phantom{k}}
+		\item \itshape bersi\underline{h} $\rightarrow$ barsi\underline{\phantom{h}}
+	\end{itemize}
+	\item Final {\bfseries -u} syllable becomes {\bfseries -o}
+	\begin{itemize}[label= ]
+		\item \itshape ar\underline{u}s $\rightarrow$ ar\underline{o}s
+		\item \itshape mab\underline{u}k $\rightarrow$ mab\underline{o}
+	\end{itemize}
+	\item Initial {\bfseries -e}, {\bfseries -er} syllables more generally become {\bfseries -a}
+	\begin{itemize}[label= ]
+		\item \itshape m\underline{e}sin $\rightarrow$ m\underline{a}sing
+		\item \itshape l\underline{e}ntera $\rightarrow$ l\underline{a}nterna
+	\end{itemize}
+\end{itemize}
+
+However, \DY{by its nature as a creole, because there is standardised orthography, because by its nature it is so rapdily varying both in time and geographically}, the application of these substitutions is in no way \DY{rigorous used 100\% of the time}. As such there are a number of variations in spelling and pronunciation that are all commonly encountered.
+
+The most \DY{notable common of these} is the use of either {\itshape o} or {\itshape u} where {\itshape u} or {\itshape uh} or {\itshape uk} would appear as a final in Indonesian. {\itshape n}, {\itshape ng}, and {\itshape m} is similarly \DY{variable}, albeit to a somewhat lesser degree. And \DY{in spelling} there is some \DY{ambiguity} over the use of {\itshape ae} or {\itshape ai} to represent \DY{/blah/}. \DY{This doesn't seem to have the same battle in pronunciation, but this may just be not noticable to my ear.}
+
+The entirely subjective experience of the author would suggest that the more `Ambonish' forms would be {\itshape o}, {\itshape ng}, and {\itshape ae} in these respective cases, \DY{as these depart further from standard Indonesian and so more independence from and local flavour than standard Indonesian, but this interpretation may be completely wrong and may well be simply down to regional variations separate to influence from Indonesia.}
+
+Whatever the case, where such variations are commonly encountered I have included them all as individual entries. This may seem a strange choice at first, and certainly it rubs me up the wrong way a little in terms of efficient presentation of information, but I think ultimately it's the best solution. I had ideas about some fancy innovative way to represent that sound and make this dictionary nice and streamlined and efficient, but that's missing the point of this being a dictionary. That's coming up with some standardised orthography, that's recording a list of words accurately for posterity, for which you'd probably be better of using IPA. In reality a dictionary is used to look up a word you encounter and see what it means. If you go to look up `maso' and it's not there because I've only included `masu' and said in that entry `also sometimes maso', well that's no use to anyone. You see a word, hear a word, and you want to look it up. I experimented with redirections, like favouring o instead of u and then in the u entry having for example `see maso', but that's just annoying. Having to keep looking up a page then half the time having to go and find some different page is frustrating, not user friendly. And at the end of the day this is a dictionary, it's a practical, functional thing.
+
+Finally, a few quick notes to wrap things up. First, in cases where a single word has multiple separate meanings, the Ambon word will be followed by a subscript number. Second, as far as pronunciation is concerned, stress tends to be noticeably on the penultimate syllable, which together with a rather sharp increase in pitch on the penultimate syllable of a sentence, both of which play a significant part in producing the distinctive Ambon accent. Finally, \DY{at the back of this dictionary I have compiled a few useful references for flora and fauna, as well as some common expressions.}
+
+
+
+
+
+%%The Ambon word is given in bold on the left of each column. On the right is the English translation. Any relevant usage notes are given in square brackets and are italicised. These could be used to note, for example, the level of formality, whether it is an expression rather than a `proper' word, or whether the translation is referring to the noun or verb form where there is any ambiguity. 
+%
+%In cases where a single word has multiple separate meanings, the Ambon word will be followed by a subscript number.
+%
+%%Here's an example entry that covers a number of these:
+%%\begin{center}
+%%\begin{minipage}{0.5\textwidth}
+%%	\entry{blah\textsubscript{1}}{adj.}{nl}{blah1}
+%%
+%%	\entry{blah\textsubscript{2}}{adj.}{nl}{blah2}
+%%
+%%	\entry{blah\textsubscript{3}}{adj.}{nl}{blah3 {\itshape [verb]}}
+%%\end{minipage}
+%%\end{center}
+%%
+%%In this example we have the Ambon word ``blah''. It has three possible translations: ``blah1'', ``blah2'', ``blah3'', where ``blah3'' means the action to wave, not a wave on the ocean.
+%
+%Stress tends to be noticeably on the penultimate syllable, which plays a significant part in producing the distinctive Ambon accent. There is generally no firm choice as to the use of o or u when appearing as a final, and no clear orthographic choice on the use of ae or ai to represent /blah/. This dictionary favours o and ae respectively, though others may perfectly reasonably disagree withthis choice, as it seems to the author that in common parlance those are more commonly used by those speakers less influence from standard Indonesian, and reflect the common vowel pattwrns in the rest of the language. Many words are derived from Indonesian by applying the following substitutions:
+%
+%\begin{itemize}
+%	\item Initial {\bfseries -e}, {\bfseries -er} syllables in grammatical prefixes become {\bfseries -a}
+%	\begin{itemize}[label= ]
+%		\item \itshape b\underline{er}diri $\rightarrow$ b\underline{a}diri
+%		\item \itshape t\underline{er}bakar $\rightarrow$ t\underline{a}bakar
+%	\end{itemize}
+%	\item Final {\bfseries -n}, {\bfseries -m} modifiers become {\bfseries -ng}
+%	\begin{itemize}[label= ]
+%		\item \itshape tema\underline{n} $\rightarrow$ tama\underline{ng}
+%		\item \itshape asa\underline{m} $\rightarrow$ asa\underline{ng}
+%	\end{itemize}
+%	\item Final {\bfseries -k}, {\bfseries -h} modifiers are dropped
+%	\begin{itemize}[label= ]
+%		\item \itshape ana\underline{k} $\rightarrow$ ana\underline{\phantom{k}}
+%		\item \itshape bersi\underline{h} $\rightarrow$ barsi\underline{\phantom{h}}
+%	\end{itemize}
+%	\item Final {\bfseries -u} syllable becomes {\bfseries -o}
+%	\begin{itemize}[label= ]
+%		\item \itshape ar\underline{u}s $\rightarrow$ ar\underline{o}s
+%		\item \itshape mab\underline{u}k $\rightarrow$ mab\underline{o}
+%	\end{itemize}
+%	\item Initial {\bfseries -e}, {\bfseries -er} syllables more generally become {\bfseries -a}
+%	\begin{itemize}[label= ]
+%		\item \itshape m\underline{e}sin $\rightarrow$ m\underline{a}sing
+%		\item \itshape l\underline{e}ntera $\rightarrow$ l\underline{a}nterna
+%	\end{itemize}
+%\end{itemize}
+
