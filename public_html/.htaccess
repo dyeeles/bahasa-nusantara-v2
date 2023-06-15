@@ -1,0 +1,6 @@
+#<IfModule mod_geoip.c>
+#  GeoIPEnable On
+#  RewriteEngine on
+#  RewriteCond %{ENV:GEOIP_COUNTRY_CODE} !^ID$
+#  RewriteRule ^ https://www.google.com$1 [R,L]
+#</IfModule>
