@@ -1,0 +1,5 @@
+this is a test of putting curly braces in the margin when a word is repeated
+
+the modification needed in the sty file is the environ bracetext thing in ambon-dictionary.tex
+
+the modifications that will need to be made to texify.sh are shown as an example in dict/dict-g.tex
