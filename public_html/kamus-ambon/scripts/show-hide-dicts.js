@@ -1,6 +1,6 @@
 function switchToEnglish() {
-  var ambonStuff = document.getElementById("DictAmbBox");
-  var englishStuff = document.getElementById("DictEngBox");
+  var ambonStuff = document.getElementById("ambBox");
+  var englishStuff = document.getElementById("engBox");
   ambonStuff.style.display = "none";
   englishStuff.style.display = "block";
 }
