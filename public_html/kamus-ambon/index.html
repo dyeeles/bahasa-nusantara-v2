@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GBVQ813VQ0"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-GBVQ813VQ0');
+    </script>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3329294279769585" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="../style.css">
+    <!-- to use icons -->
+    <script src="https://kit.fontawesome.com/7a2163d17f.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://nightly.datatables.net/js/jquery.dataTables.js"></script>
+    <!--    <script src="https://cdn.datatables.net/1.10.24/js/jquery.dataTables.js"></script>-->
+    <script src="./scripts/show-hide-dicts.js"></script>
+
+    <meta charset=utf-8 />
+
+    <title>Kamus Dwibahasa Kreol Ambon–Inggris | Ambon Creole–English Bilingual Dictionary</title>
+    <link rel="icon" type="image/png" href="../images/favicon-ambon-16x16.png" sizes="16x16">  
+    <link rel="icon" type="image/png" href="../images/favicon-ambon-32x32.png" sizes="32x32">  
+    <link rel="icon" type="image/png" href="../images/favicon-ambon-96x96.png" sizes="96x96">  
+    <link rel="icon" type="image/png" href="../images/favicon-ambon-128x128.png" sizes="128x128">  
+
+</head>
+
+
+
+<body spellcheck="false">
+
+<div id="headerBox">
+<p id="header">
+  <span>
+    <a href="/"><i class="fa-solid fa-house"></i>&emsp;</a>
+|
+<a href="./tentang">&emsp;<i class="fa-solid fa-question"></i>&emsp;</a>
+|
+<a href="mailto:dave@yeel.es?subject=Kontribusi ke Kamus Kreol Ambon">&emsp;<i class="fa-regular fa-envelope"></i></a>
+  </span>
+<hr>
+</div>
+
+<!-- disclaimer -->
+<div id="disclaimerBox">
+  <div id="disclaimer">
+    <div id="disclaimer-exclamation">!</div>
+    <div>
+      <strong>Catatan:</strong> Kamus ini merupakan <strong>draf pertama</strong> yang mungkin masih memiliki banyak ketidakakuratan. Jika Anda menemukan ketidaksesuaian terjemahan, silahkan kirim terjemahan kata yang lebih baik dengan menggunakan kotak di samping setiap kata.
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<!-- AMBON TO ENGLISH -->
+
+<div id="DictAmbBox" style="display:block">
+
+<!-- title -->
+<div id="langsBox">
+  <div id="sourceLangAmb">
+    <p>
+    <b>Kreol&nbsp;&#x23B1;</b><br>
+    <b>Ambon&nbsp;&#x23B0;</b><br>
+    </p>
+  </div>
+  <div id="targetLangEng">
+    <p>
+    <b>&nbsp;English</b><br>
+    </p>
+  </div>
+</div>
+
+<!--
+<div id="switchButton">
+  <b id="SwitchLangButton" onclick="switchToEnglish()"><i class="fa-solid fa-repeat"></i></b><br>
+</div>
+<div id="switchButton">
+  <b id="SwitchLangButton" onclick="switchToEnglish()"><i class="fa-solid fa-rotate"></i></b><br>
+</div>
+-->
+<div id="switchButton">
+  <b id="switchLangButton" onclick="switchToEnglish()"><i class="fa-solid fa-right-left"></i></b><br>
+</div>
+
+
+<!-- search -->
+<div id="searchcontainer">
+  <div id="searchbar">
+	  <input type="search" id="tableSearchAmbEng" placeholder="&#xF002;" autocomplete="off" autofocus>
+  </div>
+</div>
+
+
+<!-- table -->
+<div id="tablecontainerAmbEng" style="display:none">
+  <table id="AmbonToEnglish" style="width:100%;">
+    <thead style="background:#F5F5F5;">
+      <tr>
+        <th class=langheader id="searchcolumn">ambon</th>
+        <th class=langheader>english</th>
+	<th class=suggestEdit>membuat saran</th>
+      </tr>
+    </thead>
+    <tbody>
+	    <!--this will get filled in by the js-->
+    </tbody>
+  </table>
+</div>
+
+</div>
+
+<script src="./scripts/suggestions/table-stuff.js"></script>
+
+
+
+
+<!-- ENGLISH TO AMBON -->
+
+<div id="DictEngBox" style="display:none">
+
+<!-- title -->
+<div id="langsBox">
+  <div id="sourceLangEng">
+    <p><b>English&nbsp;</b></p>
+  </div>
+  <div id="targetLangAmb">
+    <p>
+    <b>&#x23B0;&nbsp;Kreol</b><br>
+    <b>&#x23B1;&nbsp;Ambon</b><br>
+    </p>
+  </div>
+</div>
+
+<div id="switchButton">
+  <b id="switchLangButton" onclick="switchToAmbon()"><i class="fa-solid fa-right-left"></i></b><br>
+</div>
+
+
+<!-- search -->
+<div id="searchcontainer">
+  <div id="searchbar">
+	  <input type="search" id="tableSearchEngAmb" placeholder="&#xF002;" autocomplete="off" autofocus>
+  </div>
+</div>
+
+
+<!-- table -->
+<div id="tablecontainerEngAmb" style="display:none">
+  <table id="EnglishToAmbon" style="width:100%;">
+    <thead style="background:#F5F5F5;">
+      <tr>
+        <th class=langheader id="searchcolumn">english</th>
+        <th class=langheader>ambon</th>
+	<th class=suggestEdit>membuat saran</th>
+      </tr>
+    </thead>
+    <tbody>
+	    <!--this will get filled in by the js-->
+    </tbody>
+  </table>
+</div>
+
+</div>
+
+<!--
+<script src="./scripts/suggestions/table-stuff.js"></script>
+-->
+
+
+
+<!-- separator -->
+<div class="separatorImageBox">
+  <img class="separatorImage" src="../images/ambon-outline-grey.png">
+</div>
+
+<!-- about text -->
+<div class="mainTextBody">
+  <p>
+This is an online dictionary translating day-to-day the language used in Ambon (and to some degree in Maluku more widely) into English. In future the data presented here will be adapted to a print volume, so if you're interested please keep an eye out for that, but in all likelihood this online tool will be far more useful to people.
+<br>
+<br>
+Only those words that differ from standard Indonesian, either in spelling or meaning, are featured here. Many of the words you'll see here are derived from Indonesian by applying the following substitutions:
+</p>
+
+<ul>
+	<li> Initial <b>-e</b>, <b>-er</b> syllables in grammatical prefixes become <b>-a</b></li>
+	<ul>
+	  <li><i>b<b>er</b>diri</i> → <i>b<b>a</b>diri</i></li>
+	  <li><i>t<b>er</b>bakar</i> → <i>t<b>a</b>bakar</i></li>
+	</ul>
+
+	<li> Initial <b>-e</b> syllables more generally become <b>-a</b></li>
+	<ul>
+	  <li><i>m<b>e</b>sin</i> → <i>m<b>a</b>sing</i></li>
+	  <li><i>l<b>e</b>ntera</i> → <i>l<b>a</b>nterna</i></li>
+	</ul>
+
+	<li> Final <b>-n</b>, <b>-m</b> modifiers become <b>-ng</b></li>
+	<ul>
+	  <li><i>tema<b>n</b></i> → <i>tama<b>ng</b></i></li>
+	  <li><i>asa<b>m</b></i> → <i>asa<b>ng</b></i></li>
+	</ul>
+
+	<li> Final <b>-k</b>, <b>-h</b> modifiers are dropped</li>
+	<ul>
+  	  <li><i>an<b>ak</b></i> → <i>an<b>a</b></i></li>
+	  <li><i>bers<b>ih</b></i> → <i>bars<b>i</b></i></li>
+	</ul>
+
+	<li> Final <b>-u</b> syllable becomes <b>-o</b></li>
+	<ul>
+	  <li><i>ar<b>u</b>s</i> → <i>ar<b>o</b>s</i></li>
+	  <li><i>mab<b>uk</b></i> → <i>mab<b>o</b></i></li>
+	</ul>
+</ul>
+<p>
+Stress tends to be noticeably on the penultimate syllable, which plays a significant part in producing the distinctive Ambon accent.
+</p>
+<hr>
+<p >
+This dictionary represents the collation, translation, and standardisation of five major sources:
+</p>
+<ul>
+  <li><a style="border-bottom:1px black dotted;" href='https://repositori.kemdikbud.go.id/2887/1/Kamus%20Bahasa%20Melayu%20Ambon-Indonesia%20%20%20-%20%20%20153h.pdf'><i>Kamus Bahasa Melayu Ambon-Indonesia</i></a> (Takaria &amp; Pieter, 1998) <i class="fa-solid fa-book" style="color:#a8a4a3"></i></li>
+  <li><a style="border-bottom:1px black dotted;" href='https://www.worldcat.org/title/38075818'><i>Malayu Ambong: Phonology, Morphology, Syntax</i></a> (van Minde, 1997) <i class="fa-solid fa-book" style="color:#a8a4a3"></i></li>
+  <li><a style="border-bottom:1px black dotted;" href='https://openresearch-repository.anu.edu.au/bitstream/1885/144574/1/PL-D49.pdf'><i>Holle Lists: Vocabularies in Languages of Indonesia Vol. 3/3</i></a> <i>&sect; Ambon Maleis</i> (Stokhof, 1987) <i class="fa-solid fa-book" style="color:#a8a4a3"></i></li>
+  <li><a style="border-bottom:1px black dotted;" href='https://dict.unpatti.ac.id'><i>Bahasa Ambon - English Dictionary</i></a> (Devin, 2011) <i class="fa-solid fa-computer" style="color:#a8a4a3"></i></li>
+  <li><a style="border-bottom:1px black dotted;" href='https://malukulease.blogspot.com'><i>Bahasa Ambon Hari-Hari</i></a> (Pattiasina, 2011) <i class="fa-solid fa-computer" style="color:#a8a4a3"></i></li>
+</ul>
+
+  <p>
+Additionally, an <a style="border-bottom: 1px black dotted;" href='https://www.scribd.com/document/630042635/Naskah-Kamus-Dwibahasa-Melayu-Ambon-Indonesia-Final-1-pdf'>updated version</a> of the Takaria &amp; Pieter dictionary was produced in December 2022 by the Kantor Bahasa Provinsi Maluku (part of the Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi), so in places where there are new, updated definitions these have been used. Interestingly this document seems to reproduce quite a few of Pattiasina's definitions directly. Finally, the <a style="border-bottom: 1px black dotted;" href='https://potretmaluku.id/category/kutikata/'><i>KutiKata</i> series of articles</a> (Maspaitella, 2021), has provided some additional vocabulary along with important cultural context and example sentences.
+  </p>
+</div>
+
+
+
+</body>
+
+</html>
