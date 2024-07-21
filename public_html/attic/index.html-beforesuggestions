@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html>
+
+  <head>
+
+    <link rel="stylesheet" href="./style-home.css">
+
+    <!-- to use icons -->
+    <script src="https://kit.fontawesome.com/7a2163d17f.js" crossorigin="anonymous"></script>
+
+    <!-- to handle voting -->
+    <script src="scripts/voting/vote_counter.js" defer></script>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <script src="https://nightly.datatables.net/js/jquery.dataTables.js"></script>
+    <!--<script type="text/javascript" src="https://cdn.datatables.net/fixedcolumns/4.2.1/js/dataTables.fixedColumns.min.js"></script>-->
+
+<!-- datatables settings -->
+<script>
+$(document).ready(function () {
+
+    // ambon source lang dict
+
+    var table = $('#AmbonToEnglish').DataTable( {
+	dom: 'lr', /* add i here for info display, add p for pagination display */
+        processing: true,
+        serverSide: true,
+	ajax: './scripts/background/server_processing_amb_eng.php',
+	orderFixed: [0, 'asc'],
+	search: {return: true},
+	pageLength: 50,
+	lengthChange: false,
+        scrollY: '50vh',
+        columnDefs: [
+		{ "targets": [0], "searchable": true, "sortable": true },
+	        { "targets": "_all", "searchable": false, "sortable": false },
+	]
+    });
+
+	/* custom search function that hides until search and if no search*/
+	ambTable = $('#AmbonToEnglish').DataTable();
+	$('#tableSearchAmbEng').keyup(function(){
+		ambTable.search($(this).val()).draw() ;
+  		$('#tablecontainerAmbEng').css('display', 'block');
+  		if (!this.value) { 
+  			$('#tablecontainerAmbEng').css('display', 'none');
+		};
+	});
+
+
+
+});
+
+</script>
+
+<meta charset=utf-8 />
+
+<title>Kamus Dwibahasa Kreol Ambon–Inggris | Ambon Creole–English Bilingual Dictionary</title>
+<link rel="icon" type="image/png" href="./images/favicon-ambon-16x16.png" sizes="16x16">  
+<link rel="icon" type="image/png" href="./images/favicon-ambon-32x32.png" sizes="32x32">  
+<link rel="icon" type="image/png" href="./images/favicon-ambon-96x96.png" sizes="96x96">  
+<link rel="icon" type="image/png" href="./images/favicon-ambon-128x128.png" sizes="128x128">  
+
+
+</head>
+
+<body>
+
+<p id="header">
+  <span>
+    <a href="./tentang"><i class="fa-solid fa-question"></i>&emsp;</a>|<a href="mailto:dave@yeel.es?subject=Contribution to the Ambon Dictionary">&emsp;<i class="fa-regular fa-envelope"></i></a>
+  </span>
+<hr>
+
+
+
+
+<div id="DictAmbBox" style="display:block">
+
+<div id="langsBox">
+  <div id="sourceLang">
+    <p>
+    <b>Kreol&nbsp;&#x23B1;</b><br>
+    <b>Ambon&nbsp;&#x23B0;</b><br>
+    </b></p>
+  </div>
+  <div class="otherLangs">
+    <p><b>&nbsp;English</b></p>
+  </div>
+</div>
+
+
+<div id="searchcontainer">
+  <div id="searchbar">
+    <input type="search" id="tableSearchAmbEng" placeholder="&#xF002;" autofocus>
+  </div>
+</div>
+
+<div id="tablecontainerAmbEng" style="display:none">
+  <table id="AmbonToEnglish" style="width:100%;">
+    <thead style="background:#F5F5F5;">
+      <tr>
+        <th class=langheader id="searchcolumn">ambon</th>
+        <th class=langheader>english</th>
+      </tr>
+    </thead>
+  </table>
+</div>
+
+</div> <!--dict-amb box-->
+
+</body>
+</html>
