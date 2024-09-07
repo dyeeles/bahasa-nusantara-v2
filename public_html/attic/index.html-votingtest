@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote Counter</title>
+</head>
+<body>
+    <h1>Vote Counter</h1>
+    <p id="upvoteCount">Current Upvote Count: </p>
+    <button id="upvoteButton">Upvote</button>
+    <p id="downvoteCount">Current Downvote Count: </p>
+    <button id="downvoteButton">Downvote</button>
+    <script src="scripts/voting/vote_counter.js" defer></script>
+</body>
+</html>
+
