@@ -1,0 +1,12 @@
+
+";
+
+  // use exec() because no results are returned
+  $conn->exec($sql);
+  echo 'Language filled up.';
+} catch(PDOException $e) {
+  echo $sql . "<br>" . $e->getMessage();
+}
+
+$conn = null;
+?>
