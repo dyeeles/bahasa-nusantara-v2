@@ -1,0 +1,28 @@
+what to do when updating dict:
+
+1) move the dicts from own machine to /data
+
+2) run data/sort-dict.sh to sort things out like speech marks etc. and extract only the words
+
+3) remake dict:
+	cd scripts
+	php create-dict.php
+	sh fill-dict.sh
+
+
+not needed anymore:
+
+3) drop the old version of the dict from the sql database:
+	mysql -u root -p
+	DROP DATABASE AmbonDict;
+	CREATE DATABASE AmbonDict;
+
+---------------------
+
+2) extract id word and eng word
+	awk -v FS="\t" -v OFS="\t" '{print $1,$2}' total-dict > dict-amb
+
+maybe need to manually sort out speech marks etc. before? for other projects can do it in fill-dict.sh, so maybe move this there when sorted
+it works now after I did this manually. so maybe put it in fill-dict.sh
+	sed -i s/\'/"\\\'"/g ../data/dict-amb
+	sed -i 's/\"/\\"/g' ./dict-amb && sed -i 's&\/&\\/&g' ./dict-amb && sed -i 's/\[/\\[/g' ./dict-amb && sed -i 's/\]/\\]/g' ./dict-amb && sed -i 's/(/\\(/g' ./dict-amb && sed -i 's/)/\\)/g' ./dict-amb
