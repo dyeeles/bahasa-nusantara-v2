@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GBVQ813VQ0"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-GBVQ813VQ0');
+    </script>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3329294279769585" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="../style.css">
+    <!-- to use icons -->
+    <script src="https://kit.fontawesome.com/7a2163d17f.js" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://nightly.datatables.net/js/jquery.dataTables.js"></script>
+    <!--    <script src="https://cdn.datatables.net/1.10.24/js/jquery.dataTables.js"></script>-->
+    <script src="./scripts/show-hide-dicts.js"></script>
+
+    <meta charset=utf-8 />
+
+    <title>Kamus Dwibahasa Kreol Papua–Inggris | Papua Creole–English Bilingual Dictionary</title>
+    <link rel="icon" type="image/png" href="../images/favicon-papua-16x16.png" sizes="16x16">  
+    <link rel="icon" type="image/png" href="../images/favicon-papua-32x32.png" sizes="32x32">  
+    <link rel="icon" type="image/png" href="../images/favicon-papua-96x96.png" sizes="96x96">  
+    <link rel="icon" type="image/png" href="../images/favicon-papua-128x128.png" sizes="128x128">  
+
+</head>
+
+
+
+<body spellcheck="false">
+
+<div id="headerBox">
+<p id="header">
+  <span>
+    <a href="/"><i class="fa-solid fa-house"></i>&emsp;</a>
+|
+<a href="./tentang">&emsp;<i class="fa-solid fa-question"></i>&emsp;</a>
+|
+<a href="mailto:dave@yeel.es?subject=Kontribusi ke Kamus Kreol Papua">&emsp;<i class="fa-regular fa-envelope"></i></a>
+  </span>
+<hr>
+</div>
+
+<!-- disclaimer -->
+<div id="disclaimerBox">
+  <div id="disclaimer">
+    <div id="disclaimer-exclamation">!</div>
+    <div>
+      <strong>Catatan:</strong> Kamus ini merupakan <strong>draf pertama</strong> yang mungkin masih memiliki banyak ketidakakuratan. Jika Anda menemukan ketidaksesuaian terjemahan, silahkan kirim terjemahan kata yang lebih baik dengan menggunakan kotak di samping setiap kata.
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<!-- AMBON TO ENGLISH -->
+
+<div id="DictPapBox" style="display:block">
+
+<!-- title -->
+<div id="langsBox">
+  <div id="sourceLangPap">
+    <p>
+    <b>Kreol&nbsp;&#x23B1;</b><br>
+    <b>Papua&nbsp;&#x23B0;</b><br>
+    </p>
+  </div>
+  <div id="targetLangEng">
+    <p>
+    <b>&nbsp;English</b><br>
+    </p>
+  </div>
+</div>
+
+<!--
+<div id="switchButton">
+  <b id="SwitchLangButton" onclick="switchToEnglish()"><i class="fa-solid fa-repeat"></i></b><br>
+</div>
+<div id="switchButton">
+  <b id="SwitchLangButton" onclick="switchToEnglish()"><i class="fa-solid fa-rotate"></i></b><br>
+</div>
+-->
+<div id="switchButton">
+  <b id="switchLangButton" onclick="switchToEnglish()"><i class="fa-solid fa-right-left"></i></b><br>
+</div>
+
+
+<!-- search -->
+<div id="searchcontainer">
+  <div id="searchbar">
+	  <input type="search" id="tableSearchPapEng" placeholder="&#xF002;" autocomplete="off" autofocus>
+  </div>
+</div>
+
+
+<!-- table -->
+<div id="tablecontainerPapEng" style="display:none">
+  <table id="PapuaToEnglish" style="width:100%;">
+    <thead style="background:#F5F5F5;">
+      <tr>
+        <th class=langheader id="searchcolumn">papua</th>
+        <th class=langheader>english</th>
+	<th class=suggestEdit>membuat saran</th>
+      </tr>
+    </thead>
+    <tbody>
+	    <!--this will get filled in by the js-->
+    </tbody>
+  </table>
+</div>
+
+</div>
+
+<script src="./scripts/suggestions/table-stuff.js"></script>
+
+
+
+
+<!-- ENGLISH TO AMBON -->
+
+<div id="DictEngBox" style="display:none">
+
+<!-- title -->
+<div id="langsBox">
+  <div id="sourceLangEng">
+    <p><b>English&nbsp;</b></p>
+  </div>
+  <div id="targetLangPap">
+    <p>
+    <b>&#x23B0;&nbsp;Kreol</b><br>
+    <b>&#x23B1;&nbsp;Papua</b><br>
+    </p>
+  </div>
+</div>
+
+<div id="switchButton">
+  <b id="switchLangButton" onclick="switchToPapua()"><i class="fa-solid fa-right-left"></i></b><br>
+</div>
+
+
+<!-- search -->
+<div id="searchcontainer">
+  <div id="searchbar">
+	  <input type="search" id="tableSearchEngPap" placeholder="&#xF002;" autocomplete="off" autofocus>
+  </div>
+</div>
+
+
+<!-- table -->
+<div id="tablecontainerEngPap" style="display:none">
+  <table id="EnglishToPapua" style="width:100%;">
+    <thead style="background:#F5F5F5;">
+      <tr>
+        <th class=langheader id="searchcolumn">english</th>
+        <th class=langheader>papua</th>
+	<th class=suggestEdit>membuat saran</th>
+      </tr>
+    </thead>
+    <tbody>
+	    <!--this will get filled in by the js-->
+    </tbody>
+  </table>
+</div>
+
+</div>
+
+<!--
+<script src="./scripts/suggestions/table-stuff.js"></script>
+-->
+
+
+
+<!-- separator -->
+<div class="separatorImageBox">
+  <img class="separatorImage" src="../images/papua-outline-grey.png">
+</div>
+
+<!-- about text -->
+<div class="mainTextBody">
+  <p>
+This is an online dictionary translating day-to-day the language used in much of Papua into English.
+<br>
+<br>
+Only those words that differ from standard Indonesian, either in spelling or meaning, are featured here. Many of the words you'll see here are derived from Indonesian by applying the following substitutions:
+</p>
+
+<ul>
+	<li> Initial <b>-e</b>, <b>-er</b> syllables in grammatical prefixes become <b>-a</b></li>
+	<ul>
+	  <li><i>b<b>er</b>diri</i> → <i>b<b>a</b>diri</i></li>
+	  <li><i>t<b>er</b>bakar</i> → <i>t<b>a</b>bakar</i></li>
+	</ul>
+
+	<li> Initial <b>-e</b> syllables more generally become <b>-a</b></li>
+	<ul>
+	  <li><i>m<b>e</b>sin</i> → <i>m<b>a</b>sing</i></li>
+	  <li><i>l<b>e</b>ntera</i> → <i>l<b>a</b>nterna</i></li>
+	</ul>
+
+	<li> Final <b>-n</b>, <b>-m</b> modifiers become <b>-ng</b></li>
+	<ul>
+	  <li><i>tema<b>n</b></i> → <i>tama<b>ng</b></i></li>
+	  <li><i>asa<b>m</b></i> → <i>asa<b>ng</b></i></li>
+	</ul>
+
+	<li> Final <b>-k</b>, <b>-h</b> modifiers are dropped</li>
+	<ul>
+  	  <li><i>an<b>ak</b></i> → <i>an<b>a</b></i></li>
+	  <li><i>bers<b>ih</b></i> → <i>bars<b>i</b></i></li>
+	</ul>
+
+	<li> Final <b>-u</b> syllable becomes <b>-o</b></li>
+	<ul>
+	  <li><i>ar<b>u</b>s</i> → <i>ar<b>o</b>s</i></li>
+	  <li><i>mab<b>uk</b></i> → <i>mab<b>o</b></i></li>
+	</ul>
+</ul>
+<hr>
+<p >
+This dictionary represents the collation, translation, and standardisation of two major sources:
+</p>
+<ul>
+  <li><a style="border-bottom:1px black dotted;" href='https://langsci-press.org/catalog/book/78'><i>A Grammar of Papuan Malay</i></a> (Kluge, 2017) <i class="fa-solid fa-book" style="color:#a8a4a3"></i></li>
+  <li><a style="border-bottom:1px black dotted;" href='https://upload.wikimedia.org/wikipedia/commons/2/24/Kamus_bahasa_Melayu_Papua-Indonesia.pdf'><i>Kamus Bahasa Melayu Papua-Indonesia</i></a> (Adinata, 2020) <i class="fa-solid fa-book" style="color:#a8a4a3"></i></li>
+  <li><a style="border-bottom:1px black dotted;" href='https://www.papualives.com/arti-dialek-dialek-orang-papua/'><i>Arti Dialek – Dialek Orang Papua</i></a> (PapuaLives.com, 2014) <i class="fa-solid fa-computer" style="color:#a8a4a3"></i></li>
+
+
+</body>
+
+</html>
